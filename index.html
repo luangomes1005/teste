@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamento de Consultas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Agendar Consulta</h1>
+        <form id="appointment-form">
+            <label for="patient-name">Nome do Paciente:</label>
+            <input type="text" id="patient-name" name="patient-name" required>
+
+            <label for="doctor-specialty">Especialidade do Médico:</label>
+            <select id="doctor-specialty" name="doctor-specialty" required>
+                <option value="">Selecione...</option>
+                <option value="cardiologia">Cardiologia</option>
+                <option value="dermatologia">Dermatologia</option>
+                <option value="ginecologia">Ginecologia</option>
+                <option value="pediatria">Pediatria</option>
+            </select>
+
+            <label for="appointment-date">Data:</label>
+            <input type="date" id="appointment-date" name="appointment-date" required>
+
+            <label for="appointment-time">Horário:</label>
+            <input type="time" id="appointment-time" name="appointment-time" required>
+
+            <button type="submit">Agendar</button>
+        </form>
+
+        <div id="appointments-list">
+            <h2>Próximas Consultas</h2>
+            </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
